@@ -74,3 +74,5 @@ Exploratory statistics on one synthetic extract; no eligible-balance denominator
 
 ## Author
 Rishiraj Karn (M.Sc. Data Science and Management, IIT Ropar and IIM Amritsar) · [GitHub](https://github.com/Rishi1106-Data) · [LinkedIn](https://www.linkedin.com/in/rishiraj-karn-4b9a411b5)
+
+_Last updated: December 2026._
